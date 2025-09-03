@@ -1,6 +1,15 @@
-import { configureStore } from '@reduxjs/toolkit';
+import { configureStore } from '@reduxjs/toolkit'
 
-import provider from './reducers/provider';
+import provider from './reducers/provider'
+import tokens from './reducers/tokens'
+import amm from './reducers/amm'
 
-export const store = configureStore({ reducer: { provider }, middleware: getDefaultMiddleware => getDefaultMiddleware({ serializableCheck: false }) })
+
+export const store = configureStore({
+    reducer: {
+        provider,
+        tokens,
+
+    }, middleware: getDefaultMiddleware => getDefaultMiddleware({ serializableCheck: false })
+})
 
